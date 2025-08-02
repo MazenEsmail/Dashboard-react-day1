@@ -1,3 +1,4 @@
+import photo from '../assets/picture12.png';
 function MainPage() {
     return (
         <>
@@ -9,13 +10,13 @@ function MainPage() {
                     </div>
                     <div className="left">
                         <i className="fa-solid fa-bell" />
-                        <img src="src/assets/picture12.png" alt="user image" />
+                        <img src={photo} alt="user image" />
                         <span>Mazen Esmail</span>
                     </div>
                 </div>
                 <div className="bottom">
                     <div style={{ display: 'flex', paddingLeft: 30, width: '50%' }}>
-                        <img src="src/assets/picture12.png" alt="user image" />
+                        <img src={photo} alt="user image" />
                         <span style={{ display: 'grid', marginLeft: 30 }}>
                             <span>hi there ,</span>
                             <h3>Mazen Esmail (@mazen)</h3>
@@ -115,28 +116,28 @@ function MainPage() {
                     <div className="widget trending">
                         <h3>Trending</h3>
                         <div className="trending-item">
-                            <img src="src/assets/picture12.png" alt="user avatar" />
+                            <img src={photo} alt="user avatar" />
                             <div>
                                 <strong>@tegan</strong>
                                 <p>World Peace Builder</p>
                             </div>
                         </div>
                         <div className="trending-item">
-                            <img src="src/assets/picture12.png" alt="user avatar" />
+                            <img src={photo} alt="user avatar" />
                             <div>
                                 <strong>@morgan</strong>
                                 <p>Super Cool Project</p>
                             </div>
                         </div>
                         <div className="trending-item">
-                            <img src="src/assets/picture12.png" alt="user avatar" />
+                            <img src={photo} alt="user avatar" />
                             <div>
                                 <strong>@kendall</strong>
                                 <p>Life Changing App</p>
                             </div>
                         </div>
                         <div className="trending-item">
-                            <img src="src/assets/picture12.png" alt="user avatar" />
+                            <img src={photo} alt="user avatar" />
                             <div>
                                 <strong>@alex</strong>
                                 <p>No Traffic Maker</p>

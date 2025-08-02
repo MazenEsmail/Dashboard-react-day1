@@ -16,6 +16,7 @@
 .sidebar {
   display: grid;
   align-items: center;
+  gap: 10px;
   padding-left: 60px;
   background-color: rgb(52, 166, 248);
   color: white;
